@@ -1,0 +1,5 @@
+((:version . 1) (:delegator . "operator") (:subject . "nhi-test-agent")
+ (:action . "usdc-transfer") (:cluster . "mainnet-beta") (:rpc-ids "default")
+ (:mint . "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v")
+ (:recipients "REPLACE_WITH_OPERATOR_OWNED_MAINNET_TOKEN_OWNER")
+ (:max-per-transaction . 1000) (:total-budget . 1000000) (:max-ttl . 60))

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+ROOT=/var/home/nurazhar/Solana/nhi-boundary
+LOCK=${NHI_LOCK_FILE:-$ROOT/run/policy.lock}
+mkdir -p "$(dirname "$LOCK")"
+exec flock -x "$LOCK" sbcl --script "$ROOT/bin/policy-cli.lisp" "$@"

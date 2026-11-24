@@ -1,0 +1,33 @@
+{
+  "schema": "nhi-t3-read-only-v1",
+  "at": "2026-11-24T06:55:28.960Z",
+  "endpointClass": "public-mainnet-beta",
+  "network": "mainnet-beta",
+  "keypairCandidates": 0,
+  "walletConfig": "not-found",
+  "recipientConfig": "not-found",
+  "liveSignatures": 0,
+  "liveBroadcasts": 0,
+  "usdcSpentMicrounits": 0,
+  "solSpentLamports": 0,
+  "status": "BLOCKED_NO_CONFIGURED_FUNDED_WALLET_OR_RECIPIENT",
+  "rpc": {
+    "health": {
+      "ok": true,
+      "result": "ok"
+    },
+    "latestBlockhash": {
+      "ok": true,
+      "result": {
+        "context": {
+          "apiVersion": "4.4.0",
+          "slot": 473251526
+        },
+        "value": {
+          "blockhash": "4tVWQeaJSSDdSbGRadLpSukE7LUHGVN6qEGd5X4pyVNs",
+          "lastValidBlockHeight": 451264848
+        }
+      }
+    }
+  }
+}

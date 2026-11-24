@@ -1,0 +1,14 @@
+{
+  "name": "nhi-isolated-signer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Non-production local IPC signer with an SBCL policy gate",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@solana/kit": "^8.6.0",
+    "bs58": "^6.0.0"
+  }
+}

@@ -1,0 +1,11 @@
+/run/
+/tmp/
+/node_modules/
+signer/node_modules/
+*.sock
+**/.env
+**/secrets/**
+**/id.json
+**/*-keypair.json
+**/ephemeral-key.json
+**/*.pem

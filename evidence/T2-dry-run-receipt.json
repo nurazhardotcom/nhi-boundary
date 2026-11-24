@@ -1,0 +1,34 @@
+{
+  "schema": "nhi-signer-receipt-v1",
+  "allowed": true,
+  "halted": false,
+  "intent": {
+    "version": 1,
+    "delegator": "operator",
+    "subject": "nhi-test-agent",
+    "action": "usdc-transfer",
+    "cluster": "mainnet-beta",
+    "rpcId": "default",
+    "recipient": "11111111111111111111111111111111",
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "amount": 1000,
+    "nonce": "00000000000000000000000000000001",
+    "issuedAt": 1795503248,
+    "notAfter": 1795503308
+  },
+  "decisionEventHash": "0bfe33465e4f4dd2789b2321d2150c1084f4f8811b6dc662f695b28f8aeaf5f5",
+  "signed": true,
+  "broadcast": false,
+  "blockhash": "11111111111111111111111111111111",
+  "lastValidBlockHeight": "1",
+  "unsignedSimulation": {
+    "skipped": "dry-run"
+  },
+  "feeLamports": null,
+  "owner": "AcxdjNFgHnQKoAyMZSW4mqUaC3yV4yuaNpFf7YnxXqoP",
+  "sourceTokenAccount": "11111111111111111111111111111111",
+  "destinationTokenAccount": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "signature": "64ikwx4G8NKqh1zgjZ5aPR8nF6dBTyP7cQYZuCNygqRW3GiqUjJmsuiWjAqBrSvbpM4LEhJJUBKoM1cvhcp4K9yY",
+  "messageHash": "d0ed4ae7d5884a28c0b51fadc1161148981e8b0cc9cb663460e2922053bee274",
+  "audit": "((:verified . t) (:error) (:events . 1) (:state (:spent . 1000) (:confirmed . 0) (:nonces \"00000000000000000000000000000001\") (:halted) (:halt-reason) (:sequence . 1) (:previous-hash . \"0bfe33465e4f4dd2789b2321d2150c1084f4f8811b6dc662f695b28f8aeaf5f5\") (:signatures)))"
+}

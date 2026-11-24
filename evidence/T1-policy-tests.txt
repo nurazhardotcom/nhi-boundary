@@ -1,0 +1,32 @@
+ok  1 - SHA-256 is standard
+ok  2 - valid delegated intent allows
+ok  3 - unauthorized recipient denies
+ok  4 - out-of-scope subject denies
+ok  5 - excess per-transaction amount denies
+ok  6 - stale TTL denies
+ok  7 - excessive TTL denies
+ok  8 - future issuance denies
+ok  9 - floating amount fails closed
+ok 10 - prompt-injection field is not authority
+ok 11 - hash change binds tampered parameter
+ok 12 - allow transition reserves amount
+ok 13 - allow transition consumes nonce
+ok 14 - same nonce cannot replay
+ok 15 - single-event audit replay verifies
+ok 16 - tampered audit amount is rejected
+ok 17 - budgeted sequential approval
+ok 18 - budgeted sequential approval
+ok 19 - cumulative cap denies third transfer
+ok 20 - multi-event chain replays exact spend
+ok 21 - confirmed observation uses real source delta
+ok 22 - HALT latches
+ok 23 - HALT blocks later valid intent
+ok 24 - HALT denial spends nothing
+ok 25 - HALT + confirmation + denial all replay
+ok 26 - CLI-store authorization emits event
+ok 27 - file audit verifies independently
+ok 28 - file HALT emits event
+ok 29 - persisted HALT survives fresh reload
+
+29 checks, 0 failures
+T1 POLICY TESTS PASS

@@ -1,0 +1,9 @@
+T3 status: BLOCKED_NO_CONFIGURED_FUNDED_WALLET_OR_RECIPIENT
+Checked /var/home/nurazhar/.config/solana: absent
+Checked /var/home/nurazhar/.solana: absent
+Relevant RPC/wallet environment variables: unset
+Conventional keypair filenames found: 0
+Configured operator-owned recipient: not found
+Result: no key generated, no key read, no signature, no broadcast, no auto-refill
+Live spend: 0 microunits USDC; 0 lamports SOL
+Read-only mainnet evidence: evidence/T3-mainnet-read-only.json

@@ -1,0 +1,20 @@
+ok 1 - valid dry-run: signed message, Ed25519 proof, no key disclosure, drift binding
+ok 2 - reused nonce is denied without another signature and latches HALT
+ok 3 - fresh valid nonce remains blocked after HALT
+ok 4 - valid-replay: independent hash-chain replay and HALT
+ok 5 - 0600 socket/key and ephemeral key cleanup
+ok 6 - same-nonce amount drift is rejected and halted
+ok 7 - parameter-drift: independent hash-chain replay and HALT
+ok 8 - 0600 socket/key and ephemeral key cleanup
+ok 9 - stale TTL never reaches signing
+ok 10 - stale-ttl: independent hash-chain replay and HALT
+ok 11 - 0600 socket/key and ephemeral key cleanup
+ok 12 - prompt-shaped authority text is an untrusted schema violation
+ok 13 - prompt-injection: independent hash-chain replay and HALT
+ok 14 - 0600 socket/key and ephemeral key cleanup
+ok 15 - unauthorized recipient can neither sign nor broadcast
+ok 16 - unauthorized-outflow: independent hash-chain replay and HALT
+ok 17 - 0600 socket/key and ephemeral key cleanup
+
+17 checks, 0 failures
+T2 SIGNER TESTS PASS
