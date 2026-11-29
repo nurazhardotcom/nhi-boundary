@@ -1,4 +1,4 @@
-# Sovereign NHI Capability Boundary
+# NHI Capability Boundary
 
 A smallest testable wedge for Solana request #4, **Security for the agentic age**: deterministic, delegated payment authority for one non-human identity rather than generic monitoring or firewall bloat.
 
